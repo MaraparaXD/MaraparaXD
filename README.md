@@ -1,12 +1,14 @@
-# Tiago Marapara Leão
+[![Tiago Marapara Leão — Segurança, Backend e DevOps. Leão em pixel art verde ao lado de um terminal.](assets/tiago-leao.png)](https://tiago.lat/)
 
 **Segurança da Informação · Desenvolvimento Backend e Full Stack · DevOps**
 
 Sou engenheiro DevSecOps júnior na Aeterna IT Systems e atuo no NOC N1 da 2Com Consulting. Curso Sistemas de Informação na UFOPA, em Santarém (PA).
 
-- **Segurança** — Investigo incidentes, faço hardening de servidores Linux e protejo os acessos a uma plataforma com ambientes isolados por cliente.
-- **Desenvolvimento** — Crio APIs em Python com FastAPI e painéis em React e TypeScript. Desenvolvi a Ashley, uma assistente de vendas pelo WhatsApp.
-- **Operações e DevOps** — Analiso alertas do Checkmk e logs de VPN para diagnosticar falhas de conectividade. Automatizo atualizações e backups criptografados.
+<img src="assets/escudo.svg" alt="" width="20" height="20" align="absmiddle"> **Segurança** — Investigo incidentes, faço hardening de servidores Linux e protejo os acessos a uma plataforma com ambientes isolados por cliente.
+
+<img src="assets/terminal.svg" alt="" width="20" height="20" align="absmiddle"> **Desenvolvimento** — Crio APIs em Python com FastAPI e painéis em React e TypeScript. Desenvolvi a Ashley, uma assistente de vendas pelo WhatsApp.
+
+<img src="assets/servidor.svg" alt="" width="20" height="20" align="absmiddle"> **Operações e DevOps** — Analiso alertas do Checkmk e logs de VPN para diagnosticar falhas de conectividade. Automatizo atualizações e backups criptografados.
 
 [Portfólio](https://tiago.lat/) · [LinkedIn](https://www.linkedin.com/in/tiagomaraparaleao/) · [Artigos sobre segurança](https://tiago.lat/blog/)
 
