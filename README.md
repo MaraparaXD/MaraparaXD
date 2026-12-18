@@ -6,15 +6,26 @@
 
 <img align="right" width="39%" src="assets/gato-sobre-mim.png" alt="Gato de capuz ao lado de um computador com código verde e um mapa de rede ao fundo.">
 
-Sou engenheiro DevSecOps júnior na Aeterna IT Systems e atuo no NOC N1 da 2Com Consulting. Curso Sistemas de Informação na UFOPA, em Santarém (PA).
+Oi, eu sou o **Tiago**! Curso Sistemas de Informação na Universidade Federal do Oeste do Pará (UFOPA), em Santarém. Gosto tanto de escrever uma API quanto de abrir os logs e descobrir por que ela parou de responder.
 
-<img src="assets/escudo.svg" alt="" width="20" height="20" align="absmiddle"> **Segurança** — Investigo incidentes, faço hardening de servidores Linux e protejo os acessos a uma plataforma com ambientes isolados por cliente.
+Adoro RPGs, principalmente **soulslikes**. Pra mim, “só mais uma tentativa” é uma unidade de tempo bem duvidosa. Também sou fã do Homem-Aranha, de *O Senhor dos Anéis*, de dinossauros e de mechas. Se tem robô gigante caindo na porrada, já ganhou minha atenção.
 
-<img src="assets/terminal.svg" alt="" width="20" height="20" align="absmiddle"> **Desenvolvimento** — Crio APIs em Python com FastAPI e painéis em React e TypeScript. Desenvolvi a Ashley, uma assistente de vendas pelo WhatsApp.
+E eu amo muito a **Ludmila**, minha mulher, minha princesa linda e perfeita. Ela é tudo pra mim! ❤️
 
-<img src="assets/servidor.svg" alt="" width="20" height="20" align="absmiddle"> **Operações e DevOps** — Analiso alertas do Checkmk e logs de VPN para diagnosticar falhas de conectividade. Automatizo atualizações e backups criptografados.
+### No que estou trabalhando
 
-[Portfólio](https://tiago.lat/) · [LinkedIn](https://www.linkedin.com/in/tiagomaraparaleao/) · [Artigos sobre segurança](https://tiago.lat/blog/)
+<img src="assets/terminal.svg" alt="" width="20" height="20" align="absmiddle"> Na **Aeterna IT Systems**, desenvolvo a Ashley, uma plataforma que usa APIs e IA para automatizar o atendimento e as vendas pelo WhatsApp. Também cuido da implantação das aplicações e da segurança dos servidores Linux.
+
+<img src="assets/servidor.svg" alt="" width="20" height="20" align="absmiddle"> No **NOC da 2Com Consulting**, monitoro ambientes corporativos e investigo incidentes. Quando uma VPN cai ou um serviço para de responder, analiso os logs e verifico o que aconteceu na rede, no servidor ou no contêiner. Também automatizo tarefas de rotina em ambientes com Linux, Windows e Docker.
+
+<img src="assets/escudo.svg" alt="" width="20" height="20" align="absmiddle"> Na **UFOPA/EMBRAPII**, participo de dois projetos que me fazem lidar com problemas bem diferentes.
+
+- **TechSIGAS** — Como voluntário em segurança da informação, avalio aplicações e infraestrutura, faço testes de invasão autorizados e documento os riscos que encontro e como reduzi-los.
+- **BOV IA** — Como bolsista, pesquiso uma forma de estimar o peso de um boi a partir de fotos, sem precisar de balança. A aplicação usa IA e visão computacional e ainda está em desenvolvimento.
+
+No dia a dia, uso Python, FastAPI e PostgreSQL para criar APIs REST, JavaScript, TypeScript e React nas interfaces, e Docker e Ansible para automatizar implantações. Também já trabalhei com o ERP TOTVS WinThor, integrações REST e Business Intelligence.
+
+[Portfólio](https://tiago.lat/) · [LinkedIn](https://www.linkedin.com/in/tiagomaraparaleao/) · [Docker Hub](https://hub.docker.com/u/zendarxd) · [Artigos sobre segurança](https://tiago.lat/blog/) · [E-mail](mailto:tiagomaraparaleak475@gmail.com)
 
 ## Projetos em destaque
 
@@ -34,4 +45,4 @@ Atualizações em lotes com GitLab CI/CD, Ansible e Docker Compose. Se a verific
 
 ---
 
-**Busco oportunidades júnior** em SOC/Blue Team, desenvolvimento backend ou full stack, ou DevOps, de preferência remotas. [Entre em contato](https://tiago.lat/#contato).
+**Busco oportunidades júnior** em desenvolvimento back-end, DevOps, DevSecOps e cibersegurança, de preferência remotas. [Entre em contato](https://tiago.lat/#contato).
