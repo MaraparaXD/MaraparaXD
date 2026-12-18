@@ -6,7 +6,9 @@
 
 <img align="right" width="39%" src="assets/gato-sobre-mim.png" alt="Gato de capuz ao lado de um computador com código verde e um mapa de rede ao fundo.">
 
-Oi, eu sou o **Tiago**! Curso Sistemas de Informação na Universidade Federal do Oeste do Pará (UFOPA), em Santarém. Gosto tanto de escrever uma API quanto de abrir os logs e descobrir por que ela parou de responder.
+Oi, eu sou o **Tiago**! Curso Sistemas de Informação na Universidade Federal do Oeste do Pará (UFOPA), em Santarém.
+
+Eu sou do tipo que pensa **“dá pra automatizar isso aí”** e, quando vê, o que era pra ser um script já tem API, banco de dados e painel em React. Troco ideia com a IA, testo no terminal e vou ajustando até funcionar. Aí meu lado da segurança pergunta *“beleza, mas e se eu mandar essa requisição sem estar logado?”*
 
 Adoro RPGs, principalmente **soulslikes**. Pra mim, “só mais uma tentativa” é uma unidade de tempo bem duvidosa. Também sou fã do Homem-Aranha, de *O Senhor dos Anéis*, de dinossauros e de mechas. Se tem robô gigante caindo na porrada, já ganhou minha atenção.
 
